@@ -2,7 +2,7 @@
 
 [![tests](https://github.com/amenalseady11/laravel-saudi-validation/actions/workflows/tests.yml/badge.svg)](https://github.com/amenalseady11/laravel-saudi-validation/actions/workflows/tests.yml)
 ![PHP](https://img.shields.io/badge/PHP-8.2%2B-777bb4)
-![Laravel](https://img.shields.io/badge/Laravel-11%20%7C%2012%20%7C%2013-ff2d20)
+![Laravel](https://img.shields.io/badge/Laravel-12%20%7C%2013-ff2d20)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 Validation rules for Saudi data in Laravel: **national ID, iqama, mobile numbers, IBAN (with the bank's name), VAT number, CR number, postal code and national address short code**. Messages in Arabic and English.
